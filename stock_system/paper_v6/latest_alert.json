@@ -1,7 +1,7 @@
 {
   "action": "HOLD",
-  "alert_id": "HOLD:2026-11-27",
-  "as_of": "2026-11-27",
+  "alert_id": "HOLD:2026-11-01",
+  "as_of": "2026-11-01",
   "cash_usd": -2.1510571102112408e-15,
   "current_weights": {
     "DIA": 0.08746181683856605,
@@ -14,7 +14,7 @@
   "paper_equity_usd": 1390.7419100368268,
   "paper_only": true,
   "regime": null,
-  "signal_date": "2026-11-27",
+  "signal_date": "2026-11-01",
   "target_weights": {},
   "title": "החזקה",
   "trade_count": 4
