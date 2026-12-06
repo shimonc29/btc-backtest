@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-06T07:46:11.049764+00:00",
+  "updated_at_utc": "2026-12-06T17:15:01.252214+00:00",
   "strategy": "BTC Momentum Breakout 4H V3 (FROZEN)",
   "mode": "PAPER_ONLY_NO_REAL_ORDERS",
   "symbol": "BTC-USDT",
@@ -14,25 +14,25 @@
     "slippage_rate": 0.0002
   },
   "latest_closed_bar": {
-    "open_time_utc": "2026-12-06T00:00:00+00:00",
-    "close": 44143.8,
-    "ema20": 48633.91728706933,
-    "ema50": 53740.355982240566,
-    "ema200": 63327.350564565364,
-    "atr14": 2770.1357142857155,
-    "breakout_level": 60203.1,
-    "atr_pct": 0.06275254314956381
+    "open_time_utc": "2026-12-06T12:00:00+00:00",
+    "close": 46415.9,
+    "ema20": 47748.08833516991,
+    "ema50": 52771.14847491664,
+    "ema200": 62785.70910107469,
+    "atr14": 2589.8642857142872,
+    "breakout_level": 59454.2,
+    "atr_pct": 0.055796920574938486
   },
   "signal": {
     "valid": true,
     "trend_ok": false,
     "breakout_ok": false,
-    "volatility_ok": false,
+    "volatility_ok": true,
     "entry_signal": false
   },
   "equity": 2005.2418309117604,
   "return_pct": 0.26209154558802794,
   "closed_trades": 2,
   "position": null,
-  "processed_new_closed_bars": 1
+  "processed_new_closed_bars": 3
 }
