@@ -4,14 +4,14 @@
   "as_of": "2026-12-15",
   "cash_usd": -2.1510571102112408e-15,
   "current_weights": {
-    "DIA": 0.08660873382060713,
-    "QQQ": 0.19769726961610729,
-    "SPY": 0.6106241393828321,
-    "XLK": 0.10506985718045335
+    "DIA": 0.0867336054625153,
+    "QQQ": 0.19754914762218398,
+    "SPY": 0.6105959603403781,
+    "XLK": 0.10512128657492269
   },
   "execution_note": "Signal only; no broker order is sent by this alert layer.",
   "message_he": "אין שינוי נדרש כרגע. התיק הנוכחי: SPY 61.1%, QQQ 19.8%, XLK 10.5%, DIA 8.7%.",
-  "paper_equity_usd": 1329.7085321723325,
+  "paper_equity_usd": 1319.4227240400385,
   "paper_only": true,
   "regime": null,
   "signal_date": "2026-12-15",
