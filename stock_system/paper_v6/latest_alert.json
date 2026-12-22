@@ -1,20 +1,20 @@
 {
   "action": "HOLD",
-  "alert_id": "HOLD:2026-12-18",
-  "as_of": "2026-12-18",
+  "alert_id": "HOLD:2026-12-21",
+  "as_of": "2026-12-21",
   "cash_usd": -2.1510571102112408e-15,
   "current_weights": {
-    "DIA": 0.0844639531485103,
-    "QQQ": 0.20068155921874375,
-    "SPY": 0.6055942014512029,
-    "XLK": 0.10926028618154308
+    "DIA": 0.08447497421234756,
+    "QQQ": 0.19991106720957663,
+    "SPY": 0.6065806558163228,
+    "XLK": 0.10903330276175298
   },
   "execution_note": "Signal only; no broker order is sent by this alert layer.",
-  "message_he": "אין שינוי נדרש כרגע. התיק הנוכחי: SPY 60.6%, QQQ 20.1%, XLK 10.9%, DIA 8.4%.",
-  "paper_equity_usd": 1405.320595960864,
+  "message_he": "אין שינוי נדרש כרגע. התיק הנוכחי: SPY 60.7%, QQQ 20.0%, XLK 10.9%, DIA 8.4%.",
+  "paper_equity_usd": 1410.9241683185999,
   "paper_only": true,
   "regime": null,
-  "signal_date": "2026-12-18",
+  "signal_date": "2026-12-21",
   "target_weights": {},
   "title": "החזקה",
   "trade_count": 4
